@@ -1,5 +1,7 @@
-## Hi there 👋
+## Olá! Sou Expedito 👋
 
+<p>Atualmente sou estudante da UNIT-PE do curso de Analise e Desenvolvimento de sistemas.</p>
+<p>Estou em processo de transição de carreira e aos poucos tentando aperfeiçoar meus conhecimentos dentro da área de TI e se possivel, futuramente aplicar meus conhecimentos da área da saúde em sistemas voltados para tal.</p>
 <!--
 **expeditomagalhaes-xp/expeditomagalhaes-xp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
